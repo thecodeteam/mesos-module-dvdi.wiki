@@ -4,7 +4,7 @@ The project expects that branching will be named in standard ways.  Please submi
 
 Versioning
 ==========
-The project is leveraging standard semantic versioning.  For example, `0.1.2-rc3+4+dirty` as reported through `rexray version` would mean the following.
+The project is leveraging standard semantic versioning.  For example, `0.1.2-rc3` as reported through the version tag.
 
 Type|Description
 ----|----
