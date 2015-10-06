@@ -5,11 +5,11 @@ Releases
 
 Milestone|Maintainer|Target Date|Goals
 ---------|-----------|-----|----
-[mesos-module-dvdi-0.1.0](https://github.com/emccode/rexray/issues?q=milestone%3A0.1.0)|@cantbewong|10/07/2015|[Release 0.1](https://github.com/emccode/mesos-module-dvdi/wiki/Release-0.1)
+[mesos-module-dvdi-0.1.0](https://github.com/emccode/mesos-module-dvdi/issues?q=milestone%3A0.1.0)|@cantbewong|10/07/2015|[Release 0.1](https://github.com/emccode/mesos-module-dvdi/wiki/Release-0.1)
 
 Roadmap
 ========
-See the issues filed with a [roadmap](https://github.com/emccode/cantbewong/labels/roadmap) label.
+See the issues filed with a [roadmap](https://github.com/emccode/mesos-module-dvdi/labels/roadmap) label.
 
 Maintainers
 ===========
