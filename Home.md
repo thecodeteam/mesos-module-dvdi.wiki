@@ -5,7 +5,7 @@ Releases
 
 Milestone|Maintainer|Target Date|Goals
 ---------|-----------|-----|----
-[mesos-module-dvdi-0.2.0](https://github.com/emccode/mesos-module-dvdi/issues?q=milestone%3A0.2.0)|@cantbewong||[Release 0.2](https://github.com/emccode/mesos-module-dvdi/wiki/Release-0.2)
+[mesos-module-dvdi-0.2.0](https://github.com/emccode/mesos-module-dvdi/issues?q=milestone%3A0.2.0)|@cantbewong|11/06/2015|[Release 0.2](https://github.com/emccode/mesos-module-dvdi/wiki/Release-0.2)
 [mesos-module-dvdi-0.1.0](https://github.com/emccode/mesos-module-dvdi/issues?q=milestone%3A0.1.0)|@cantbewong|10/07/2015|[Release 0.1](https://github.com/emccode/mesos-module-dvdi/wiki/Release-0.1)
 
 Roadmap
