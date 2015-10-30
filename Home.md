@@ -18,4 +18,4 @@ Maintainers
 Name|Github User
 -----|-----
 Steve Wong|[@cantbewong](https://github.com/cantbewong)
-Clint Kitson|[@clintonskitson](https://github.com/clintonskitson)
+David vonThenen[@dvonthenen](https://github.com/dvonthenen)
