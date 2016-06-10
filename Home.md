@@ -5,6 +5,7 @@ Releases
 
 Milestone|Maintainer|Target Date|Goals
 ---------|-----------|-----|----
+[mesos-module-dvdi-0.4.3](https://github.com/emccode/mesos-module-dvdi/issues?utf8=✓&q=milestone%3A0.4.3)|@cantbewong|04/18/2016|[Release 0.4.3](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.4.3)
 [mesos-module-dvdi-0.4.2](https://github.com/emccode/mesos-module-dvdi/issues?utf8=✓&q=milestone%3A0.4.2)|@cantbewong|04/18/2016|[Release 0.4.2](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.4.2)
 [mesos-module-dvdi-0.4.1](https://github.com/emccode/mesos-module-dvdi/issues?utf8=%E2%9C%93&q=milestone%3A0.4.1)|@cantbewong|02/10/2016|[Release 0.4.1](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.4.1)
 [mesos-module-dvdi-0.4.0](https://github.com/emccode/mesos-module-dvdi/issues?utf8=%E2%9C%93&q=milestone%3A0.4.0)|@cantbewong|01/12/2016|[Release 0.4](https://github.com/emccode/mesos-module-dvdi/releases/tag/v0.4.0)
